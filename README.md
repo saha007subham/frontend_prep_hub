@@ -366,7 +366,7 @@ This project is licensed under the **MIT License**.
 Frontend Engineer | React Developer | JavaScript Enthusiast
 
 - GitHub: https://github.com/saha007subham
-- LinkedIn: https://www.linkedin.com/in/subhamsaha/
+- LinkedIn: https://www.linkedin.com/in/saha007subham/
 
 ---
 
